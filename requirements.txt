@@ -1,0 +1,18 @@
+# WiFi Brute Force Tool - Requirements
+# 
+# This package uses only Python standard library modules.
+# No external dependencies are required for basic functionality.
+
+# Development dependencies (optional)
+# Install with: pip install -r requirements-dev.txt
+
+# Python >= 3.7 required
+# The following standard library modules are used:
+# - subprocess (for executing netsh commands)
+# - argparse (for CLI argument parsing)
+# - logging (for logging functionality)
+# - time (for delays and timing)
+# - itertools (for password generation)
+# - string (for character sets)
+# - typing (for type hints)
+# - re (for regex pattern matching)

@@ -1,0 +1,18 @@
+# Include important files in source distribution
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+
+# Include documentation
+recursive-include docs *.md *.rst *.txt
+
+# Include examples
+recursive-include examples *.py *.txt *.md
+
+# Exclude unnecessary files
+global-exclude __pycache__
+global-exclude *.py[cod]
+global-exclude *.so
+global-exclude .DS_Store
+global-exclude *.log
