@@ -450,9 +450,9 @@ SOFTWARE.
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/wifi-brute-tool/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/wifi-brute-tool/discussions)
-- **Email**: security@example.com
+- **Issues**: [GitHub Issues](https://github.com/codesearcher-notbot/wifi-brute-tool/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/codesearcher-notbot/wifi-brute-tool/discussions)
+- **Email**: github.poppy814@passinbox.com
 
 ---
 
